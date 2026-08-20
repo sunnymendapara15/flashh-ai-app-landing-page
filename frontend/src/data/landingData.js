@@ -147,7 +147,7 @@ export const LANDING_DATA = {
       author: "Marcus Chen",
       role: "Principal Infrastructure Architect, ScaleFlow"
     }
-  ],
+  },
   howItWorks: [
     {
       step: "01",
